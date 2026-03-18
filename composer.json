@@ -31,7 +31,7 @@
         "greenter/xmldsig": "^5.0",
         "mikehaertl/phpwkhtmltopdf": "^2.4",
         "nelexa/zip": "^4.0",
-        "symfony/validator": "^5.0 || ^6.0",
+        "symfony/validator": "^5.0 || ^6.0 || ^7.0 || ^8.0",
         "twig/twig": "~3.0"
     },
     "require-dev": {
@@ -39,7 +39,7 @@
         "mockery/mockery": "^1.2",
         "phpstan/phpstan": "^1.9",
         "phpunit/phpunit": "^9",
-        "vimeo/psalm": "~5.10.0"
+        "vimeo/psalm": "^6.13"
     },
     "suggest": {
         "ext-dom": "For xml, xml-parser, cpe-validator, ws package",
